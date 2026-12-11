@@ -1,6 +1,6 @@
 # Malcolm McCarthy
 
-Systems administrator and technology supervisor at Missouri State University: campus POS, Apple sales and service,
+System Administrator and Electronics Buyer at Missouri State University: campus POS, Apple sales and service,
 procurement. Before that: IT Support Analyst II at CoxHealth through its Cerner-to-Epic transition, lead website
 developer, and logistics plans and IT asset manager in the U.S. Air Force.
 
